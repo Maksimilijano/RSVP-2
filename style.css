@@ -6,7 +6,7 @@
      --bela :#F3F2EC;
 }
 body {
-    background-image: url(/Img/Pozadina\ RSVP.PNG);
+    background-image: url(Img/Pozadina\ RSVP.PNG);
     background-repeat: no-repeat;
     background-size: cover;
 }
@@ -113,3 +113,4 @@ form button:hover{
     transform: translateY(-2px);
     cursor: pointer;
 }
+
